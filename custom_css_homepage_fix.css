@@ -194,6 +194,12 @@
     margin-top: 12px !important;
 }
 
+/* The CMS editor wraps the arrow buttons in a <p>; display: contents removes it
+   from layout so the buttons are flex items of .nav-wrapper again */
+.nav-wrapper > p {
+    display: contents !important;
+}
+
 .slide-border-radius {
     border-radius: 2rem !important;
 }
